@@ -30,6 +30,7 @@ During a routine security audit, an employee's workstation was flagged for unusu
 3. The decoded text reveals the password in the format `zip_password=<password>`.
 4. Use this password to open `flag.zip`.
 5. Read the flag from the extracted text file.
+Demo: https://drive.google.com/file/d/1TPmyTHJrm_9I2_b6GwDmquap7R-P9G20/view?usp=sharing
 
 ## Learning Outcomes
 
